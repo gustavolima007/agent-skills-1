@@ -1,6 +1,6 @@
 # Skills
 
-Install the skills into your project, without Sno Station (`cos` and `pl` are complete only with it):
+Install the skills into your project. 13 of the 40 skills run without Sno Station ([which ones](../README.md#install-as-a-plugin)); most of the others call its programs:
 
 ```bash
 npx -y skills add sno-ai/agent-skills -y
