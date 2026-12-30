@@ -22,9 +22,9 @@ To pick from a list instead, run this. It asks a few questions in your terminal:
 npx skills add sno-ai/agent-skills
 ```
 
-Run these in your project folder, or add `-g` to install for every project. `cos` and `pl` are complete only with Sno Station.
+Run these in your project folder, or add `-g` to install for every project. 13 of the 40 skills run without Sno Station ([which ones](#install-as-a-plugin)); most of the others call its programs.
 
-Some skills need Sno Station programs to run. For all skills and their programs, tell your agent `install sno.ai from GitHub: https://sno.ai/install/skills`.
+For all skills and their programs, tell your agent `install sno.ai from GitHub: https://sno.ai/install/skills`.
 
 - [`peer-review`](skills/J-peer-review-and-audit/peer-review/) — An AI from another vendor reviews your change in a fresh session. Reviewers take turns, and the ones whose findings turn out real get picked more often. Works on its own; with Sno Station it checks quota first.
 - [`less-is-more`](skills/J-peer-review-and-audit/less-is-more/) — Keep the code that solves the problem and cut unnecessary complexity.
@@ -297,7 +297,7 @@ codex plugin add sno-agent-skills@sno-ai
 ```
 
 `sno-agent-skills` holds every skill; most of them call Sno Station programs, so install Sno Station too.
-For only the 13 skills that run without Sno Station, install `sno-agent-skills-standalone@sno-ai` instead.
+For only the 13 skills that run without Sno Station, install `sno-agent-skills-standalone@sno-ai` instead. Those 13 are `peer-review`, `less-is-more`, `owner-intent-audit`, `agentic-walkthrough`, `first-principles-review`, `e2e-environment-preflight`, `e2e-red-triage`, `charter`, `shellscript-coder`, `ts-coder`, `python-coder`, `rust-coder` and `test-writer`.
 
 ## Skill guides
 
